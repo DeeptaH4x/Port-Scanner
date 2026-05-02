@@ -1,0 +1,62 @@
+ ⨯ Error [AI_APICallError]: Incorrect API key provided: sk-dev-p******lder. You can find your API key at https://platform.openai.com/account/api-keys.
+    at <unknown> (turbopack://[project]/node_modules/@ai-sdk/provider-utils/src/response-handler.ts:58:15)
+    at async postToApi (turbopack://[project]/node_modules/@ai-sdk/provider-utils/src/post-to-api.ts:81:27)
+    at async OpenAIChatLanguageModel.doGenerate (turbopack://[project]/node_modules/@ai-sdk/openai/src/openai-chat-language-model.ts:284:49)
+    at async fn (turbopack://[project]/node_modules/ai/core/generate-text/generate-text.ts:291:29)
+    at async (turbopack://[project]/node_modules/ai/core/telemetry/record-span.ts:18:21)
+    at async _retryWithExponentialBackoff (turbopack://[project]/node_modules/ai/util/retry-with-exponential-backoff.ts:37:11)
+    at async fn (turbopack://[project]/node_modules/ai/core/generate-text/generate-text.ts:251:31)
+    at async (turbopack://[project]/node_modules/ai/core/telemetry/record-span.ts:18:21)
+    at async generateTitleFromUserMessage (turbopack://[project]/app/(chat)/actions.ts:18:26)
+    at async POST (turbopack://[project]/app/(chat)/api/chat/route.ts:73:18)
+    at async AppRouteRouteModule.do (file:///F:/Cyber-Chat-Goat-master/Cyber-Chat-Goat-master/node_modules/next/dist/compiled/next-server/dist/src/server/route-modules/app-route/module.ts:527:14)
+    at async AppRouteRouteModule.handle (file:///F:/Cyber-Chat-Goat-master/Cyber-Chat-Goat-master/node_modules/next/dist/compiled/next-server/dist/src/server/route-modules/app-route/module.ts:654:30)
+    at async doRender (file:///F:/Cyber-Chat-Goat-master/Cyber-Chat-Goat-master/node_modules/next/src/server/base-server.ts:2553:29)
+    at async responseGenerator (file:///F:/Cyber-Chat-Goat-master/Cyber-Chat-Goat-master/node_modules/next/src/server/base-server.ts:3054:21)
+    at async DevServer.renderToResponseWithComponentsImpl (file:///F:/Cyber-Chat-Goat-master/Cyber-Chat-Goat-master/node_modules/next/src/server/base-server.ts:3109:23)
+    at async DevServer.renderPageComponent (file:///F:/Cyber-Chat-Goat-master/Cyber-Chat-Goat-master/node_modules/next/src/server/base-server.ts:3666:15)
+    at async DevServer.renderToResponseImpl (file:///F:/Cyber-Chat-Goat-master/Cyber-Chat-Goat-master/node_modules/next/src/server/base-server.ts:3728:23)
+    at async DevServer.pipeImpl (file:///F:/Cyber-Chat-Goat-master/Cyber-Chat-Goat-master/node_modules/next/src/server/base-server.ts:1739:20)
+    at async NextNodeServer.handleCatchallRenderRequest (file:///F:/Cyber-Chat-Goat-master/Cyber-Chat-Goat-master/node_modules/next/src/server/next-server.ts:1032:6)
+    at async DevServer.handleRequestImpl (file:///F:/Cyber-Chat-Goat-master/Cyber-Chat-Goat-master/node_modules/next/src/server/base-server.ts:1499:8)
+    at async (file:///F:/Cyber-Chat-Goat-master/Cyber-Chat-Goat-master/node_modules/next/src/server/dev/next-dev-server.ts:514:13)
+    at async Span.traceAsyncFn (file:///F:/Cyber-Chat-Goat-master/Cyber-Chat-Goat-master/node_modules/next/src/trace/trace.ts:143:13)
+    at async DevServer.handleRequest (file:///F:/Cyber-Chat-Goat-master/Cyber-Chat-Goat-master/node_modules/next/src/server/dev/next-dev-server.ts:512:19)
+    at async invokeRender (file:///F:/Cyber-Chat-Goat-master/Cyber-Chat-Goat-master/node_modules/next/src/server/lib/router-server.ts:284:10)
+    at async handleRequest (file:///F:/Cyber-Chat-Goat-master/Cyber-Chat-Goat-master/node_modules/next/src/server/lib/router-server.ts:530:15)
+    at async requestHandlerImpl (file:///F:/Cyber-Chat-Goat-master/Cyber-Chat-Goat-master/node_modules/next/src/server/lib/router-server.ts:576:6)
+    at async Server.requestListener (file:///F:/Cyber-Chat-Goat-master/Cyber-Chat-Goat-master/node_modules/next/src/server/lib/start-server.ts:146:6)
+  56 |       return {
+  57 |         responseHeaders,
+> 58 |         value: new APICallError({
+     |               ^
+  59 |           message: errorToMessage(parsedError),
+  60 |           url,
+  61 |           requestBodyValues, {
+  cause: undefined,
+  url: 'https://api.openai.com/v1/chat/completions',
+  requestBodyValues: [Object],
+  statusCode: 401,
+  responseHeaders: [Object],
+  responseBody: '{\n' +
+    '    "error": {\n' +
+    '        "message": "Incorrect API key provided: sk-dev-p******lder. You can find your API key at https://platform.openai.com/account/api-keys.",\n' +
+    '        "type": "invalid_request_error",\n' +
+    '        "param": null,\n' +
+    '        "code": "invalid_api_key"\n' +
+    '    }\n' +
+    '}\n',
+  isRetryable: false,
+  data: [Object]
+}
+ ⨯ AI_APICallError: Incorrect API key provided: sk-dev-p******lder. You can find your API key at https://platform.openai.com/account/api-keys.
+    at F:\Cyber-Chat-Goat-master\Cyber-Chat-Goat-master\.next\server\chunks\node_modules_e3d35f._.js:9640:24
+    at async postToApi (F:\Cyber-Chat-Goat-master\Cyber-Chat-Goat-master\.next\server\chunks\node_modules_e3d35f._.js:9554:36)
+    at async OpenAIChatLanguageModel.doGenerate (F:\Cyber-Chat-Goat-master\Cyber-Chat-Goat-master\.next\server\chunks\node_modules_e3d35f._.js:12315:54)
+    at async fn (F:\Cyber-Chat-Goat-master\Cyber-Chat-Goat-master\.next\server\chunks\node_modules_ai_dist_index_mjs_1ce7e4._.js:3219:44)
+    at async F:\Cyber-Chat-Goat-master\Cyber-Chat-Goat-master\.next\server\chunks\node_modules_ai_dist_index_mjs_1ce7e4._.js:239:28
+    at async _retryWithExponentialBackoff (F:\Cyber-Chat-Goat-master\Cyber-Chat-Goat-master\.next\server\chunks\node_modules_ai_dist_index_mjs_1ce7e4._.js:90:16)
+    at async fn (F:\Cyber-Chat-Goat-master\Cyber-Chat-Goat-master\.next\server\chunks\node_modules_ai_dist_index_mjs_1ce7e4._.js:3178:40)
+    at async F:\Cyber-Chat-Goat-master\Cyber-Chat-Goat-master\.next\server\chunks\node_modules_ai_dist_index_mjs_1ce7e4._.js:239:28
+    at async generateTitleFromUserMessage (F:\Cyber-Chat-Goat-master\Cyber-Chat-Goat-master\.next\server\chunks\[root of the server]__a984d5._.js:886:29)
+    at async POST (F:\Cyber-Chat-Goat-master\Cyber-Chat-Goat-master\.next\server\chunks\[root of the server]__a984d5._.js:977:23)
